@@ -1,0 +1,1 @@
+This project runs locally using XAMPP. After starting Apache and MySQL, import the database in phpMyAdmin, place the files in the htdocs/crud_app folder, and open http://localhost/crud_app/ in your browser. The app lets users register and log in. Logged-in users can add, update, or delete products with images. All data is stored in a MySQL database. 
